@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 380" fill="none">
+  <defs>
+    <linearGradient id="knitBg" x1="0" y1="0" x2="480" y2="380" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAF2F4"/>
+      <stop offset="100%" stop-color="#F2E2E6"/>
+    </linearGradient>
+    <linearGradient id="boxPink" x1="250" y1="190" x2="440" y2="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F8E1E6"/>
+      <stop offset="100%" stop-color="#EAC2CC"/>
+    </linearGradient>
+    <linearGradient id="bagPink2" x1="210" y1="80" x2="360" y2="270" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F6D7DF"/>
+      <stop offset="100%" stop-color="#E5B8C2"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Soft knit background texture -->
+  <rect x="16" y="16" width="448" height="348" rx="28" fill="url(#knitBg)" stroke="#EED5DC" stroke-width="1.5"/>
+  <path d="M40 70C80 56 120 84 160 70C200 56 240 84 280 70C320 56 360 84 400 70" stroke="#E5CDD4" stroke-width="2" stroke-linecap="round"/>
+  <path d="M40 120C80 106 120 134 160 120C200 106 240 134 280 120C320 106 360 134 400 120" stroke="#E5CDD4" stroke-width="2" stroke-linecap="round"/>
+  <path d="M40 310C80 296 120 324 160 310C200 296 240 324 280 310C320 296 360 324 400 310" stroke="#E5CDD4" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Signature Pink Bag in background right -->
+  <g transform="translate(226 68)">
+    <path d="M36 34C36 8 54 -2 68 -2C82 -2 100 8 100 34" stroke="#C8909D" stroke-width="3.5" stroke-linecap="round"/>
+    <rect x="12" y="30" width="112" height="146" rx="10" fill="url(#bagPink2)" stroke="#C8909D" stroke-width="1.5"/>
+    <text x="68" y="106" text-anchor="middle" fill="#2B2022" font-family="Cormorant Garamond, Georgia, serif" font-size="16" letter-spacing="4">ELORA</text>
+  </g>
+
+  <!-- Gift Box with Satin Ribbon -->
+  <g transform="translate(254 202)">
+    <rect x="0" y="24" width="170" height="106" rx="10" fill="url(#boxPink)" stroke="#C8909D" stroke-width="1.5"/>
+    <rect x="-6" y="12" width="182" height="28" rx="8" fill="#FCEFF2" stroke="#C8909D" stroke-width="1.5"/>
+    <!-- Vertical ribbon -->
+    <rect x="74" y="12" width="22" height="118" fill="#C8909D" fill-opacity="0.28"/>
+    <!-- Ribbon bow on lid -->
+    <path d="M85 12C68 -6 46 -4 44 6C42 15 62 18 85 12Z" fill="#E8BFC9" stroke="#C8909D" stroke-width="1.4"/>
+    <path d="M85 12C102 -6 124 -4 126 6C128 15 108 18 85 12Z" fill="#E8BFC9" stroke="#C8909D" stroke-width="1.4"/>
+    <circle cx="85" cy="12" r="4.5" fill="#FFFDFD" stroke="#C8909D" stroke-width="1.4"/>
+  </g>
+
+  <!-- Close-up Powder Hang Tag with Satin Ribbon -->
+  <g transform="translate(56 82) rotate(-6)">
+    <!-- Satin ribbon tie -->
+    <path d="M68 -18C52 -36 30 -32 32 -16C34 -4 52 0 68 -18Z" fill="#E8BFC9" stroke="#C8909D" stroke-width="1.5"/>
+    <path d="M68 -18C84 -36 106 -32 104 -16C102 -4 84 0 68 -18Z" fill="#E8BFC9" stroke="#C8909D" stroke-width="1.5"/>
+    <path d="M68 -18V22" stroke="#C8909D" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Tag body -->
+    <rect x="0" y="12" width="136" height="206" rx="14" fill="#FFFDFD" stroke="#E5B8C2" stroke-width="1.8"/>
+    <rect x="8" y="20" width="120" height="190" rx="10" fill="#FAF2F4" stroke="#EED5DC" stroke-width="1"/>
+    <!-- Eyelet -->
+    <circle cx="68" cy="34" r="6" fill="#FFFDFD" stroke="#C8A984" stroke-width="2"/>
+    <!-- Bow + ELORA + slogan -->
+    <path d="M68 82C62 74 51 73 48 79C46 84 54 88 63 85C65 84 67 83 68 82Z" stroke="#C8909D" stroke-width="1.3"/>
+    <path d="M68 82C74 74 85 73 88 79C90 84 82 88 73 85C71 84 69 83 68 82Z" stroke="#C8909D" stroke-width="1.3"/>
+    <circle cx="68" cy="82" r="2" fill="#FFFDFD" stroke="#C8909D" stroke-width="1.2"/>
+    <text x="68" y="114" text-anchor="middle" fill="#2B2022" font-family="Cormorant Garamond, Georgia, serif" font-size="22" letter-spacing="4.5">ELORA</text>
+    <line x1="32" y1="126" x2="104" y2="126" stroke="#C8A984" stroke-width="1"/>
+    <text x="68" y="148" text-anchor="middle" fill="#6F5A5F" font-family="Cormorant Garamond, Georgia, serif" font-style="italic" font-size="13">wear your mood ♡</text>
+  </g>
+</svg>
