@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <rect width="220" height="220" rx="18" fill="#FAF2F4"/>
+  <!-- Dress -->
+  <path d="M68 48L74 88L54 178C76 184 106 184 128 178L108 88L114 48C100 54 82 54 68 48Z" fill="#F0C7D1" stroke="#C8909D" stroke-width="1.4" stroke-linejoin="round"/>
+  <!-- Cardigan drape -->
+  <path d="M58 52L44 134L62 136L70 84" stroke="#E0C8CF" stroke-width="1.5" fill="#FFFDFD" fill-opacity="0.85"/>
+  <!-- Signature ELORA Gift Box -->
+  <rect x="128" y="130" width="60" height="46" rx="6" fill="#F8E1E6" stroke="#C8909D" stroke-width="1.4"/>
+  <rect x="124" y="122" width="68" height="14" rx="4" fill="#FFFDFD" stroke="#C8909D" stroke-width="1.4"/>
+  <rect x="154" y="122" width="8" height="54" fill="#C8909D" fill-opacity="0.3"/>
+  <path d="M158 122C150 112 140 113 140 118C140 122 148 124 158 122Z" fill="#E8BFC9" stroke="#C8909D" stroke-width="1.1"/>
+  <path d="M158 122C166 112 176 113 176 118C176 122 168 124 158 122Z" fill="#E8BFC9" stroke="#C8909D" stroke-width="1.1"/>
+</svg>

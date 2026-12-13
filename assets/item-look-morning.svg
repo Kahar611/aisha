@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" fill="none">
+  <rect width="220" height="220" rx="18" fill="#FAF2F4"/>
+  <!-- Sweater -->
+  <path d="M58 46L38 112L54 116L62 78L60 124H122L120 78L128 116L144 112L124 46C106 52 76 52 58 46Z" fill="#FFFFFF" stroke="#E2CFD5" stroke-width="1.4" stroke-linejoin="round"/>
+  <!-- Skirt -->
+  <path d="M62 124L48 184C72 190 110 190 134 184L120 124H62Z" fill="#F4D7DF" stroke="#C8909D" stroke-width="1.4" stroke-linejoin="round"/>
+  <!-- Mini Bag -->
+  <path d="M150 128C150 118 158 114 164 114C170 114 178 118 178 128" stroke="#C8A984" stroke-width="2" stroke-linecap="round"/>
+  <rect x="140" y="128" width="48" height="42" rx="7" fill="#E8BFC9" stroke="#C8909D" stroke-width="1.4"/>
+  <circle cx="164" cy="144" r="2.2" fill="#FFFDFD"/>
+</svg>

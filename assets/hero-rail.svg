@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 440" fill="none">
+  <defs>
+    <linearGradient id="goldRail" x1="40" y1="50" x2="520" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#DFC4A0"/>
+      <stop offset="50%" stop-color="#C8A984"/>
+      <stop offset="100%" stop-color="#B08E67"/>
+    </linearGradient>
+    <linearGradient id="dressWhite" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F7EEF0"/>
+    </linearGradient>
+    <linearGradient id="dressPink" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F4D3DC"/>
+      <stop offset="100%" stop-color="#E5B8C2"/>
+    </linearGradient>
+    <linearGradient id="dressBeige" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F3EAE0"/>
+      <stop offset="100%" stop-color="#E4D4C3"/>
+    </linearGradient>
+    <linearGradient id="dressBlack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B3033"/>
+      <stop offset="100%" stop-color="#251C1E"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Floor shadow -->
+  <ellipse cx="280" cy="414" rx="220" ry="12" fill="#C8909D" fill-opacity="0.14"/>
+
+  <!-- Champagne-gold clothing rail frame -->
+  <path d="M72 410V78C72 64 82 54 96 54H464C478 54 488 64 488 78V410" stroke="url(#goldRail)" stroke-width="5" stroke-linecap="round"/>
+  <line x1="56" y1="410" x2="108" y2="410" stroke="url(#goldRail)" stroke-width="5" stroke-linecap="round"/>
+  <line x1="452" y1="410" x2="504" y2="410" stroke="url(#goldRail)" stroke-width="5" stroke-linecap="round"/>
+  <line x1="72" y1="388" x2="488" y2="388" stroke="url(#goldRail)" stroke-width="2.5" stroke-opacity="0.7"/>
+
+  <!-- Garment 1: Milky White Silk Blouse -->
+  <g transform="translate(122 54)">
+    <path d="M22 0C22 10 22 14 22 18" stroke="#C8A984" stroke-width="2.2"/>
+    <path d="M22 18L-8 34H52L22 18Z" stroke="#C8A984" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M-8 34L-22 126L-4 130L2 72L-2 204H46L42 72L48 130L66 126L52 34H-8Z" fill="url(#dressWhite)" stroke="#E7D7DC" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M22 36V198" stroke="#ECE0E4" stroke-width="1.1"/>
+  </g>
+
+  <!-- Garment 2: Powder-Pink Midi Dress -->
+  <g transform="translate(216 54)">
+    <path d="M26 0V18" stroke="#C8A984" stroke-width="2.2"/>
+    <path d="M26 18L-4 34H56L26 18Z" stroke="#C8A984" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M6 34L12 106L-10 278C14 286 38 286 62 278L40 106L46 34H6Z" fill="url(#dressPink)" stroke="#D9A8B5" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M12 106H40" stroke="#C8909D" stroke-width="1.5"/>
+    <path d="M16 120L8 274M26 120V280M36 120L44 274" stroke="#D9A3B1" stroke-width="1" stroke-opacity="0.6"/>
+  </g>
+
+  <!-- Garment 3: Warm Beige Cardigan / Coat -->
+  <g transform="translate(312 54)">
+    <path d="M26 0V18" stroke="#C8A984" stroke-width="2.2"/>
+    <path d="M26 18L-6 34H58L26 18Z" stroke="#C8A984" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M-6 34L-18 164L0 168L4 94L0 248H52L48 94L52 168L70 164L58 34H-6Z" fill="url(#dressBeige)" stroke="#D4C2AF" stroke-width="1.3" stroke-linejoin="round"/>
+    <path d="M26 34V248" stroke="#CBB7A2" stroke-width="1.3"/>
+    <circle cx="21" cy="96" r="2.2" fill="#C8A984"/>
+    <circle cx="21" cy="128" r="2.2" fill="#C8A984"/>
+    <circle cx="21" cy="160" r="2.2" fill="#C8A984"/>
+  </g>
+
+  <!-- Garment 4: Classic Charcoal/Black Silhouette Dress -->
+  <g transform="translate(406 54)">
+    <path d="M22 0V18" stroke="#C8A984" stroke-width="2.2"/>
+    <path d="M22 18L-6 34H50L22 18Z" stroke="#C8A984" stroke-width="2" stroke-linejoin="round"/>
+    <path d="M4 34L10 112L-4 270C14 276 30 276 48 270L34 112L40 34H4Z" fill="url(#dressBlack)" stroke="#2B2022" stroke-width="1.2" stroke-linejoin="round"/>
+    <path d="M10 112H34" stroke="#C8A984" stroke-width="1.3" stroke-opacity="0.75"/>
+  </g>
+</svg>
